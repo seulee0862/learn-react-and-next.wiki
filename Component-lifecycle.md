@@ -5,6 +5,7 @@
 
 ### Lifecycle control
 - Component lifecycle의 단계별로 제어 하는 것을 말한다.
+- useEffect를 사용하여 제어합니다.
 
 mount ex)
 ```js
