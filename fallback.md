@@ -33,23 +33,3 @@ export const getStaticProps = async (context) => {
 };
 
 ```
-
-
-export default function PostDetail() {
-  return <div>...</div>;
-}
- 
-export const getStaticPaths = async () => {
-  return {
-    paths: [{ params: { id: "1" } }],
-    fallback: ___?,
-  };
-};
- 
-export const getStaticProps = async (context) => {
-  const { id } = context.params;
-  return {...}
-};
-이번에는 "~/post/9123" 같은 경로의 요청(사전에 생성되지 않은 페이지)이 들어오면 SSR 방식으로 즉각적으로 페이지를 생성해 반환하고자 합니다.
-
-이때 getStaticPaths의 fallback 옵션으로 무엇을 설정해야 할까요?
